@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0c0e0e">
+<title>Скачать Astrall — Windows x64</title>
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined&display=block">
+<script defer src="world.js"></script>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0c0e0e;color:white;font:16px 'Segoe UI',sans-serif}
+main{position:relative;isolation:isolate;display:flex;align-items:center;min-height:100vh;min-height:100svh;padding:64px 10vw}
+#world,main:before{position:absolute;inset:0;width:100%;height:100%;z-index:-2;image-rendering:pixelated}main:before{content:'';z-index:-1;background:linear-gradient(90deg,#0c0e0efc,#0c0e0ec9 33%,transparent 80%)}
+section{width:min(310px,100%)}img{display:block;width:88px;height:88px;object-fit:contain}h1{font-size:clamp(52px,7vw,78px);line-height:1.1;letter-spacing:-.045em;margin:16px 0 32px}
+a,button{display:flex;align-items:center;justify-content:center;border:0;color:white;border-radius:7px;cursor:pointer;transition:background .16s,transform .12s}a{height:50px;gap:9px;text-decoration:none;background:#185638;font-weight:600}a:hover{background:#216b49}a:active,button:active{transform:scale(.98)}:focus-visible{outline:2px solid #75ba91;outline-offset:4px}small{display:block;text-align:center;margin-top:12px;color:#c1cbc5;font-size:14px}
+button{position:absolute;bottom:22px;right:22px;background:#242826;width:42px;height:42px}button:hover{background:#343936}button[hidden]{display:none}button span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}i.material-icons-outlined{font-style:normal;font-size:22px;width:22px;overflow:hidden}
+@media(max-width:700px){main{justify-content:center;text-align:center}main:before{background:linear-gradient(#0c0e0e44,#0c0e0ed9 62%,#0c0e0eb5)}img{margin:auto}}
+@media(prefers-reduced-motion:reduce){a,button{transition:none}}
+</style>
+</head>
+<body><main>
+<canvas id="world" aria-hidden="true"></canvas>
+<section><img src="logo.png" alt=""><h1>Astrall</h1>
+<a href="https://github.com/mge-bro/astrall_launcher/releases/latest/download/AstrallSetup.exe"><i class="material-icons-outlined" aria-hidden="true">&#xe2c4;</i>Скачать Astrall</a>
+<small>Windows x64 · AstrallSetup.exe</small></section>
+<button id="time" type="button" hidden><i class="material-icons-outlined" aria-hidden="true">&#xe430;</i><span>Включить рассвет</span></button>
+</main></body></html>
